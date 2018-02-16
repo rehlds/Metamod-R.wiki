@@ -5,3 +5,4 @@
 * [[Installing]]
 * [[Settings]]
 * [[Troubbleshouting]]
+* [[Compilling metamod-r]]
