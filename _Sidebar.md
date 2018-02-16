@@ -5,6 +5,7 @@
   - [[Установка]]
   - [[Настройка]]
   - [[Устранение проблем]]
+  - [[Компиляция metamod-r]]
 
 - ![](https://i.imgur.com/rm67tUZ.png) [[English version]]
   - [[Credits]]
@@ -12,3 +13,4 @@
   - [[Installing]]
   - [[Settings]]
   - [[Troubbleshouting]]
+  - [[Compilling metamod-r]]
