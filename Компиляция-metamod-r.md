@@ -5,8 +5,8 @@
 #### Перечень необходимого программного обеспечения:
 
 - [x] [Java Development Kit \ JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-- [x] ![](https://i.imgur.com/t23p9tU.png) Windows: [Visual Studio 2015](https://www.visualstudio.com/vs/older-downloads/) and [later](https://www.visualstudio.com/downloads/)
-- [x] ![](https://i.imgur.com/AzhAYR4.png) Linux: [Intel C++ Compiler 13](https://software.intel.com/en-us/c-compilers) and later
+- [x] ![](https://i.imgur.com/t23p9tU.png) Windows: [Visual Studio 2015](https://www.visualstudio.com/vs/older-downloads/) и [новее](https://www.visualstudio.com/downloads/)
+- [x] ![](https://i.imgur.com/AzhAYR4.png) Linux: [Intel C++ Compiler 13](https://software.intel.com/en-us/c-compilers) и новее
  
 ***
  
