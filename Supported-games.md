@@ -6,7 +6,7 @@ Enthusiasts from the community looked at the famous versions of _Metamod_,
 * [metamod-p](https://github.com/jkivilin/metamod-p/blob/master/metamod/games.h), 
 * [metamod-p-cmake](https://github.com/SamVanheer/Metamod-P-CMake/blob/master/metamod/games.h) (just Fork, optimized for c-make build)
 * [metamod-am\metamod-hl1](https://github.com/alliedmodders/metamod-hl1/blob/master/metamod/games.h) from [alliedmodders](https://github.com/alliedmodders/).
-made the cleared and actual list of mods,checked (**`briefly*`**) performance and added support "out-of-the-box" of these games in **[Metamod-r](https://github.com/theAsmodai/metamod-r)**. 
+made the cleared and actual list of modes,checked (**`briefly*`**) performance and added support "out-of-the-box" of these games in **[Metamod-r](https://github.com/theAsmodai/metamod-r)**. 
 
 ## Supported games
 :heavy_check_mark: - Supported :x: - Unsupported  :star: - Tested by community
@@ -94,3 +94,5 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Wizard Wars](http://www.moddb.com/mods/wizard-wars/downloads/) | :heavy_check_mark: |  :heavy_check_mark: | Also`Beta`-version. 
 | [WormsHL](http://www.moddb.com/mods/wormshl/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Zombie Panic](http://www.moddb.com/mods/zombie-panic/downloads/) | :heavy_check_mark: |  :heavy_check_mark:  
+
+* _modes, exept 'Counter-Strike 1.6', 'Half-Life 1' and the others marked: star: - tested only for successful launch in the [ReHLDS] environment (https://github.com/dreamstalker/ReHLDS) + [Metamod-r](https://github.com/theAsmodai/metamod-r). There were no Intensive checks. The compatibility chart is "advance". Nowadays there is a more deep testing and we try to identify all the problems with mods._
