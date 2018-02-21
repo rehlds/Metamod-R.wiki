@@ -1,6 +1,6 @@
 ## [![](https://i.imgur.com/ou0wy1S.png)](https://github.com/theAsmodai/metamod-r/wiki/English-version) Back
 
-Enthusiasts from the community walked through the famous versions of _Metamod_,
+Enthusiasts from the community looked at the famous versions of _Metamod_,
 
 * [metamod (Original)](https://sourceforge.net/projects/metamod/files/Metamod%20Sourcecode/1.20/) ("games.h"), 
 * [metamod-p](https://github.com/jkivilin/metamod-p/blob/master/metamod/games.h), 
@@ -11,39 +11,39 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 ## Supported games
 :heavy_check_mark: - Supported :x: - Unsupported  :star: - Tested by community
 
-| Игра \ Мод | ![](https://i.imgur.com/t23p9tU.png) | ![](https://i.imgur.com/AzhAYR4.png) | Заметка
+| Game \ Mod | ![](https://i.imgur.com/t23p9tU.png) | ![](https://i.imgur.com/AzhAYR4.png) | Note
 | ------------- | ------| ------|------|
 | [Action Half-Life](http://www.moddb.com/mods/action-half-life/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |
 | [Adrenaline Gamer](https://github.com/martinwebrant/agmod) | :heavy_check_mark: |  :heavy_check_mark:  |  
-| [Azure Sheep](http://www.moddb.com/mods/azure-sheep/downloads/) | :heavy_check_mark: |  :x: |  Нету исполняемых файлов для Linux.
+| [Azure Sheep](http://www.moddb.com/mods/azure-sheep/downloads/) | :heavy_check_mark: |  :x: |  There are no executable files for Linux.
 | [Base Defense](http://www.moddb.com/mods/b-def/downloads/) |  :heavy_check_mark: |  :heavy_check_mark: | 
-| [Brain Bread](http://www.moddb.com/mods/brainbread/downloads/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux. 
-| [Brutal Half-Life](http://www.moddb.com/mods/brutal-half-life/downloads/) | :heavy_check_mark: |  :x: |  Нету исполняемых файлов для Linux. 
-| [Bumper Cars](http://www.moddb.com/mods/bumper-cars/downloads/) |   :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux. 
-| [BuzzyBots](http://www.moddb.com/mods/buzzybots/downloads) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux. 
-| [Chicken Fortress 3](http://www.moddb.com/mods/chicken-fortress-3/downloads/) | :heavy_check_mark:  | :x: | Нету исполняемых файлов для Linux. 
-| [Counter-Strike 1.0](http://www.moddb.com/mods/counter-strike/downloads/counter-strike-10-for-steam) | :heavy_check_mark:  | :x: | Нету исполняемых файлов для Linux. 
-| [Counter-Strike 1.5](http://www.moddb.com/mods/counter-strike/downloads/counter-strike-15-for-steam) | :heavy_check_mark:  | :x: | Нету исполняемых файлов для Linux. 
+| [Brain Bread](http://www.moddb.com/mods/brainbread/downloads/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
+| [Brutal Half-Life](http://www.moddb.com/mods/brutal-half-life/downloads/) | :heavy_check_mark: |  :x: |  There are no executable files for Linux.
+| [Bumper Cars](http://www.moddb.com/mods/bumper-cars/downloads/) |   :heavy_check_mark: |  :x: | There are no executable files for Linux.
+| [BuzzyBots](http://www.moddb.com/mods/buzzybots/downloads) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
+| [Chicken Fortress 3](http://www.moddb.com/mods/chicken-fortress-3/downloads/) | :heavy_check_mark:  | :x: | There are no executable files for Linux.
+| [Counter-Strike 1.0](http://www.moddb.com/mods/counter-strike/downloads/counter-strike-10-for-steam) | :heavy_check_mark:  | :x: | There are no executable files for Linux. 
+| [Counter-Strike 1.5](http://www.moddb.com/mods/counter-strike/downloads/counter-strike-15-for-steam) | :heavy_check_mark:  | :x: | There are no executable files for Linux.
 | [Counter-Strike 1.6](http://store.steampowered.com/app/10/CounterStrike/) :star: | :heavy_check_mark: | :heavy_check_mark: | 
 | [Counter-Strike:Condition Zero](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark:
-| [Counter-Strike:Condition Zero Deleted Scenes](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark: | Однопользовательский мод, сделанный на основе мультиплеера.
+| [Counter-Strike:Condition Zero Deleted Scenes](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark: | Single-user mod made on multiplayer.
 | [Day of Defeat](http://store.steampowered.com/app/30/Day_of_Defeat/) | :heavy_check_mark: | :heavy_check_mark:
 | [Deathmatch Classic](http://store.steampowered.com/app/40/Deathmatch_Classic/) | :heavy_check_mark: | :heavy_check_mark:
 | [Desert Crisis](http://www.moddb.com/mods/desert-crisis/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Digital Paintball](http://www.moddb.com/mods/digital-paintball/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Earth's Special Forces](http://www.moddb.com/mods/earths-special-forces/downloads/) :star: | :heavy_check_mark: | :heavy_check_mark: |
-| [Existence](http://www.moddb.com/mods/existence/downloads/) | :heavy_check_mark: |  :x:  | Нету исполняемых файлов для Linux.
-| [Firearms](http://www.moddb.com/mods/firearms/downloads/) | :heavy_check_mark: |  :x:  | Нету исполняемых файлов для Linux.
+| [Existence](http://www.moddb.com/mods/existence/downloads/) | :heavy_check_mark: |  :x:  | There are no executable files for Linux.
+| [Firearms](http://www.moddb.com/mods/firearms/downloads/) | :heavy_check_mark: |  :x:  | There are no executable files for Linux.
 | [Frontline Force](http://www.moddb.com/mods/front-line-force/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [Gangsta Wars](http://www.moddb.com/mods/gangsta-wars/downloads/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux.
-| [Gangwars](http://www.moddb.com/mods/gangwars/downloads/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux.
+| [Gangsta Wars](http://www.moddb.com/mods/gangsta-wars/downloads/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
+| [Gangwars](http://www.moddb.com/mods/gangwars/downloads/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
 | [Global Warfare](http://www.moddb.com/mods/global-warfare/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [Goldeneye](http://www.moddb.com/mods/goldeneye-mod/downloads/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux.
-| [Gunman Chronicles](http://www.moddb.com/games/gunman-chronicles/downloads/gunman-chronicles-steam-version/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux. 
+| [Goldeneye](http://www.moddb.com/mods/goldeneye-mod/downloads/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
+| [Gunman Chronicles](http://www.moddb.com/games/gunman-chronicles/downloads/gunman-chronicles-steam-version/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
 | [HL-Rally](http://www.moddb.com/mods/hl-rally/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |  
-| [Half-Life](http://store.steampowered.com/app/70/HalfLife/) :star: | :heavy_check_mark: | :heavy_check_mark: | Также альтернативный клиент [Bugfixed and improved HL release](https://github.com/LevShisterov/BugfixedHL) :star: .
+| [Half-Life](http://store.steampowered.com/app/70/HalfLife/) :star: | :heavy_check_mark: | :heavy_check_mark: | Alternative client [Bugfixed and improved HL release](https://github.com/LevShisterov/BugfixedHL) :star: .
 | [Half-Life 1.5: Weapon Edition](http://www.moddb.com/mods/half-life-weapon-edition/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [Half-Life: Blue Shift](http://store.steampowered.com/app/130/HalfLife_Blue_Shift/) | :heavy_check_mark: | :heavy_check_mark: | Однопользовательский мод, сделанный на основе мультиплеера.
+| [Half-Life: Blue Shift](http://store.steampowered.com/app/130/HalfLife_Blue_Shift/) | :heavy_check_mark: | :heavy_check_mark: | Single-user mod based on multiplayer.
 | [Half-Life: Decay](http://www.moddb.com/mods/half-life-decay/downloads/) :star:| :heavy_check_mark: | :x: | Нету исполняемых файлов для Linux.
 | [Headcrab Frenzy](http://www.moddb.com/mods/headcrab-frenzy/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |  
 | [Holy Wars](http://www.moddb.com/mods/holy-wars/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
@@ -51,16 +51,16 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [International Online Soccer](http://www.moddb.com/mods/international-online-soccer/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Judgement](http://www.moddb.com/mods/judgement/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Kanonball](http://www.moddb.com/mods/kanonball/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [Master Sword](http://www.moddb.com/mods/master-sword/downloads/) [Continued](http://www.moddb.com/mods/master-sword-continued-111/downloads) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux. 
+| [Master Sword](http://www.moddb.com/mods/master-sword/downloads/) [Continued](http://www.moddb.com/mods/master-sword-continued-111/downloads) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
 | [Monkeystrike](http://www.moddb.com/mods/monkeystrike/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Morbid Inclination](http://www.moddb.com/mods/morbid-inclination/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Move In!](http://www.moddb.com/mods/move-in/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Natural Selection](https://unknownworlds.com/ns/) :star:| :heavy_check_mark: | :heavy_check_mark: | Также `Beta`-версия. 
 | [Open-Source Jailbreak](http://www.moddb.com/mods/open-source-jailbreak/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |
-| [openAG](https://github.com/YaLTeR/OpenAG) |  :heavy_check_mark: |   :heavy_check_mark: | Также альтернативный open-source клиент для мода `Adrenaline Gamer`.
+| [openAG](https://github.com/YaLTeR/OpenAG) |  :heavy_check_mark: |   :heavy_check_mark: | Alternative open-source client for `Adrenaline Gamer` mod.
 | [Operations 1942](http://www.moddb.com/mods/operations-1942/downloads/) | :heavy_check_mark: |  :heavy_check_mark:
 | [Opposing Force](http://store.steampowered.com/app/50/HalfLife_Opposing_Force/) | :heavy_check_mark: | :heavy_check_mark:
-| [Out Break](http://www.moddb.com/mods/outbreak-half-life/downloads/) | :heavy_check_mark: |  :x: | Нету исполняемых файлов для Linux.
+| [Out Break](http://www.moddb.com/mods/outbreak-half-life/downloads/) | :heavy_check_mark: |  :x: | There are no executable files for Linux.
 | [Outlawsmod](http://www.moddb.com/mods/outlaws/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Over Ground](http://www.moddb.com/mods/over-ground/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Oz Deathmatch](http://ozdeathmatch.com/) | :heavy_check_mark: |  :heavy_check_mark: 
@@ -77,8 +77,8 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Science & Industry](http://www.moddb.com/mods/science-and-industry/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Scientist Hunt](http://www.moddb.com/mods/scientist-hunt/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Snow-War](http://www.moddb.com/mods/snow-war/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [StargateTC](http://www.moddb.com/mods/stargatetc/downloads/) :star:| :heavy_check_mark:  |  :heavy_check_mark: | Все версии: `1.x` и `2.x`.
-| [Sven Coop](http://store.steampowered.com/app/225840/Sven_Coop/) :star: | :heavy_check_mark:  |  :heavy_check_mark: | Все версии: `legacy` и `steam`. На `5.x` пользователи [испытывают проблемы](https://github.com/theAsmodai/metamod-r/issues/17#issuecomment-362253473).
+| [StargateTC](http://www.moddb.com/mods/stargatetc/downloads/) :star:| :heavy_check_mark:  |  :heavy_check_mark: | All versions: `1.x` и `2.x`.
+| [Sven Coop](http://store.steampowered.com/app/225840/Sven_Coop/) :star: | :heavy_check_mark:  |  :heavy_check_mark: | All versions: `legacy` and `steam`. `5.x` users [have the problems](https://github.com/theAsmodai/metamod-r/issues/17#issuecomment-362253473).
 | [Swarm](http://www.moddb.com/mods/swarm/downloads) | :heavy_check_mark:  |  :heavy_check_mark: |  
 | [Team Fortress Classic](http://store.steampowered.com/app/20/Team_Fortress_Classic/) | :heavy_check_mark: | :heavy_check_mark:
 | [The Battle Grounds](http://www.moddb.com/mods/battle-grounds/downloads/) | :heavy_check_mark:  |  :heavy_check_mark: |  
@@ -91,6 +91,6 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Underworld Bloodline](http://www.moddb.com/mods/underworld-bloodline/downloads/) | :heavy_check_mark:  |  :heavy_check_mark: 
 | [VampireSlayer](http://www.moddb.com/mods/vampire-slayer/downloads/) | :heavy_check_mark:  |  :heavy_check_mark: 
 | [Wanted!](http://www.moddb.com/mods/wanted-the-western-mod-steam/downloads/) | :heavy_check_mark:  |  :heavy_check_mark: 
-| [Wizard Wars](http://www.moddb.com/mods/wizard-wars/downloads/) | :heavy_check_mark: |  :heavy_check_mark: | Также `Beta`-версия. 
+| [Wizard Wars](http://www.moddb.com/mods/wizard-wars/downloads/) | :heavy_check_mark: |  :heavy_check_mark: | Also`Beta`-version. 
 | [WormsHL](http://www.moddb.com/mods/wormshl/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Zombie Panic](http://www.moddb.com/mods/zombie-panic/downloads/) | :heavy_check_mark: |  :heavy_check_mark:  
