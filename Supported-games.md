@@ -26,7 +26,7 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Counter-Strike 1.5](http://www.moddb.com/mods/counter-strike/downloads/counter-strike-15-for-steam) | :heavy_check_mark:  | :x: | There are no executable files for Linux.
 | [Counter-Strike 1.6](http://store.steampowered.com/app/10/CounterStrike/) :star: | :heavy_check_mark: | :heavy_check_mark: | 
 | [Counter-Strike:Condition Zero](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark:
-| [Counter-Strike:Condition Zero Deleted Scenes](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark: | Single-user mod made on multiplayer.
+| [Counter-Strike:Condition Zero Deleted Scenes](http://store.steampowered.com/app/80/CounterStrike_Condition_Zero/) | :heavy_check_mark: | :heavy_check_mark: | Single-user mod based on multiplayer.
 | [Day of Defeat](http://store.steampowered.com/app/30/Day_of_Defeat/) | :heavy_check_mark: | :heavy_check_mark:
 | [Deathmatch Classic](http://store.steampowered.com/app/40/Deathmatch_Classic/) | :heavy_check_mark: | :heavy_check_mark:
 | [Desert Crisis](http://www.moddb.com/mods/desert-crisis/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
@@ -44,7 +44,7 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Half-Life](http://store.steampowered.com/app/70/HalfLife/) :star: | :heavy_check_mark: | :heavy_check_mark: | Alternative client [Bugfixed and improved HL release](https://github.com/LevShisterov/BugfixedHL) :star: .
 | [Half-Life 1.5: Weapon Edition](http://www.moddb.com/mods/half-life-weapon-edition/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Half-Life: Blue Shift](http://store.steampowered.com/app/130/HalfLife_Blue_Shift/) | :heavy_check_mark: | :heavy_check_mark: | Single-user mod based on multiplayer.
-| [Half-Life: Decay](http://www.moddb.com/mods/half-life-decay/downloads/) :star:| :heavy_check_mark: | :x: | Нету исполняемых файлов для Linux.
+| [Half-Life: Decay](http://www.moddb.com/mods/half-life-decay/downloads/) :star:| :heavy_check_mark: | :x: | There are no executable files for Linux.
 | [Headcrab Frenzy](http://www.moddb.com/mods/headcrab-frenzy/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |  
 | [Holy Wars](http://www.moddb.com/mods/holy-wars/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Hostile Intent](http://www.moddb.com/mods/hostile-intent/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
@@ -55,7 +55,7 @@ made the cleared and actual list of mods,checked (**`briefly*`**) performance an
 | [Monkeystrike](http://www.moddb.com/mods/monkeystrike/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Morbid Inclination](http://www.moddb.com/mods/morbid-inclination/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Move In!](http://www.moddb.com/mods/move-in/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
-| [Natural Selection](https://unknownworlds.com/ns/) :star:| :heavy_check_mark: | :heavy_check_mark: | Также `Beta`-версия. 
+| [Natural Selection](https://unknownworlds.com/ns/) :star:| :heavy_check_mark: | :heavy_check_mark: | Also `Beta`-version. 
 | [Open-Source Jailbreak](http://www.moddb.com/mods/open-source-jailbreak/downloads/) | :heavy_check_mark: |  :heavy_check_mark: |
 | [openAG](https://github.com/YaLTeR/OpenAG) |  :heavy_check_mark: |   :heavy_check_mark: | Alternative open-source client for `Adrenaline Gamer` mod.
 | [Operations 1942](http://www.moddb.com/mods/operations-1942/downloads/) | :heavy_check_mark: |  :heavy_check_mark:
