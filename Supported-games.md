@@ -1,5 +1,11 @@
 ## [![](https://i.imgur.com/ou0wy1S.png)](https://github.com/theAsmodai/metamod-r/wiki/English-version) Back
 
+* [metamod (Original)](https://sourceforge.net/projects/metamod/files/Metamod%20Sourcecode/1.20/) ("games.h"), 
+* [metamod-p](https://github.com/jkivilin/metamod-p/blob/master/metamod/games.h), 
+* [metamod-p-cmake](https://github.com/SamVanheer/Metamod-P-CMake/blob/master/metamod/games.h) (just Fork, optimized for c-make build)
+* [metamod-am\metamod-hl1](https://github.com/alliedmodders/metamod-hl1/blob/master/metamod/games.h) from [alliedmodders](https://github.com/alliedmodders/).
+made the cleared and actual list of mods,checked (**`briefly*`**) performance and added support "out-of-the-box" of these games in **[Metamod-r](https://github.com/theAsmodai/metamod-r)**. 
+
 ## Supported games
 :heavy_check_mark: - Supported :x: - Unsupported  :star: - Tested by community
 
