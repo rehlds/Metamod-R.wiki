@@ -26,7 +26,7 @@ gamedll "dlls\mp.dll"
 gamedll_linux "dlls/cs.so"
 ```
 * In the desired line replace the contents of the path to metamod-r:
-_ _ For Windows versions of your server:_
+_ For Windows versions of your server:_
 ```
 gamedll "addons\metamod\metamod.dll"
 ```
@@ -39,8 +39,8 @@ gamedll_linux "addons/metamod/metamod_i386.so"
 
 # Check
 
-After a successful installation of ** Metamod-r** you can check the performance by running the game server.
-** Metamod-r ** works:
+After a successful installation of **Metamod-r** you can check the performance by running the game server.
+**Metamod-r** works:
 ![](https://i.imgur.com/VScngBr.png)
 If it doesn't,
 ![](https://i.imgur.com/HPKRiBF.png)
