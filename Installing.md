@@ -11,7 +11,7 @@ Do not forget that **Metamod-r** is compatible only with the following server ve
 
 # Installing on the game server
 * Download the latest version of _**Metamod-r**_ [![Download](https://camo.githubusercontent.com/2b15ec2fc402e02b66fde9eab7e896406caeddac/687474703a2f2f7265686c64732e6f72672f76657273696f6e2f6d6574616d6f642d2d722e737667)](http://teamcity.rehlds.org/guestAuth/downloadArtifacts.html?buildTypeId=Metamod_Publish&buildId=lastSuccessful) into any convenient place.
-* Unzip the folder _**addons** _ into your mod folder from the downloaded zip archive.![](https://i.imgur.com/ptx3MZx.png)
+* Unzip the folder _**addons**_ into your mod folder from the downloaded zip archive.![](https://i.imgur.com/ptx3MZx.png)
 In case of any problem with determining the name of the directory, please refer to the summary table, which is represented by **[here](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting)**._
 * Find the 'liblist' file.gam`in the mod folder, make a backup copy of it (if you want) and open the file with any convenient text editor.
 * Find `liblist ' in the file.gam 'strings containing' gamedll`and 'gamedll_linux'. For example, `Half-Life 1 would look like this:_
