@@ -1,3 +1,3 @@
 ## [![](https://i.imgur.com/ou0wy1S.png)](https://github.com/theAsmodai/metamod-r/wiki/English-version) Back
-Check out [list of supported games](https://github.com/theAsmodai/metamod-r/wiki/Supported-games) and make sure that there is your game in the list. Don't be upset if it's not. After installation you can check the performance of **Metamod-r** with your `unsupported` mod after fine tuning by this [article](https://github.com/theAsmodai/metamod-r/wiki/Settings). There is a possibility that the game will start._
+Check out [list of supported games](https://github.com/theAsmodai/metamod-r/wiki/Supported-games) and make sure that there is your game in the list. _Don't be upset if it's not. After installation you can check the performance of **Metamod-r** with your `unsupported` mod after fine tuning by this [article](https://github.com/theAsmodai/metamod-r/wiki/Settings). There is a possibility that the game will start._
 ![](https://i.imgur.com/ptx3MZx.png)
