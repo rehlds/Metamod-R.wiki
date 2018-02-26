@@ -14,7 +14,7 @@ Do not forget that **Metamod-r** is compatible only with the following server ve
 * Unzip the folder _**addons**_ into your mod folder from the downloaded zip archive.![](https://i.imgur.com/ptx3MZx.png)
 _In case of any problem with determining the name of the directory, please refer to the summary table, which is represented by **[here](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting)**._
 * Find the 'liblist' file.gam`in the mod folder, make a backup copy of it (if you want) and open the file with any convenient text editor.
-* Find `liblist ' in the file.gam 'strings containing' gamedll`and 'gamedll_linux'. _For example, `Half-Life' 1 would look like this:_
+* Find `liblist ' in the file.gam 'strings containing' gamedll`and 'gamedll_linux'. _For example, `Half-Life 1` 1 would look like this:_
 ```
 gamedll "dlls\hl.dll"
 gamedll_linux "dlls/hl.so"
