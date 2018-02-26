@@ -39,9 +39,9 @@ gamedll_linux "addons/metamod/metamod_i386.so"
 
 # Check
 
-After a successful installation of * * Metamod-r** you can check the performance by running the game server. In case of ** Metamod-r * * works the message will appear:
+After a successful installation of ** Metamod-r** you can check the performance by running the game server.
+** Metamod-r ** works:
 ![](https://i.imgur.com/VScngBr.png)
 If it doesn't,
 ![](https://i.imgur.com/HPKRiBF.png)
 contact [the Troubleshooting guide](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting).
-![](https://i.imgur.com/ptx3MZx.png)
