@@ -26,7 +26,7 @@ gamedll "dlls\mp.dll"
 gamedll_linux "dlls/cs.so"
 ```
 * In the desired line replace the contents of the path to metamod-r:
-_ For Windows versions of your server:_
+_For Windows versions of your server:_
 ```
 gamedll "addons\metamod\metamod.dll"
 ```
