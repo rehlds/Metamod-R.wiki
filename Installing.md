@@ -36,7 +36,7 @@ _For Linux-versions of your server:_
 gamedll_linux "addons/metamod/metamod_i386.so"
 ```
 * Save the changes to `liblist.gam` file.
-* Installation * * Metamod-r** is completed.
+* Installation **Metamod-r** is completed.
 
 # Check
 
