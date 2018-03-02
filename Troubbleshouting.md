@@ -20,11 +20,11 @@ This will help for a more thorough analysis and possibly correction of your prob
 *** 
 ## Universally
  
-## ![] (https://i.imgur.com/t23p9tU.png) Windows 
+## ![](https://i.imgur.com/t23p9tU.png) Windows 
 
 ### Once metamod-r is installed the server shuts down immediately
 
-## ![] (https://i.imgur.com/AzhAYR4.png) Linux
+## ![](https://i.imgur.com/AzhAYR4.png) Linux
 
 `Subsection needs to be expanded`
 
