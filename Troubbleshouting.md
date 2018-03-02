@@ -30,9 +30,9 @@ This will help for a more thorough analysis and possibly correction of your prob
 
 ### Summary table:
 
-'Folder' - the directory of your mod or game. In columns ![] (https://i.imgur.com/t23p9tU.png) and ![] (https://i.imgur.com/AzhAYR4.png) the names of the executable files from the folder 'dlls`, which is located in the directory`your mod or game'.
+`Folder` - the directory of your mod or game. In columns ![] (https://i.imgur.com/t23p9tU.png) and ![] (https://i.imgur.com/AzhAYR4.png) the names of the executable files from the folder 'dlls`, which is located in the directory`your mod or game'.
 
-: x: - platform version does not exist
+:x: - platform version does not exist
 
 | Game \ Mod | Folder |   ![](https://i.imgur.com/t23p9tU.png) | ![](https://i.imgur.com/AzhAYR4.png)
 | ------------- | ------| ------|------|
