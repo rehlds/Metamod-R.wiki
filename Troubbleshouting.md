@@ -126,3 +126,4 @@ This will help for a more thorough analysis and possibly correction of your prob
 | [Zombie Panic](http://www.moddb.com/mods/zombie-panic/downloads/) | zp | mp.dll | hl.so   
 
 ***
+Any assistance and contribution to the project is welcome. The more tests and feedback, the stronger the development of Metamod-r and other related products. Goodluck!
