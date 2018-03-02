@@ -4,7 +4,7 @@
 
 ## How to report about the problem correctly:
 
-If you want to make an offer, register a mistake, your fail or you need "live" help and assistance-you can always apply [here] (https://github.com/theAsmodai/metamod-r/issues). Just press the green `New issue` button and fill out the form.
+If you want to make an offer, register a mistake, your fail or you need "live" help and assistance-you can always apply [here](https://github.com/theAsmodai/metamod-r/issues). Just press the green `New issue` button and fill out the form.
 
 Developers will be grateful if the description of the problem be as much detail as possible:
 * The version of your operating system;
@@ -30,7 +30,7 @@ This will help for a more thorough analysis and possibly correction of your prob
 
 ### Summary table:
 
-`Folder` - the directory of your mod or game. In columns ![] (https://i.imgur.com/t23p9tU.png) and ![](https://i.imgur.com/AzhAYR4.png) the names of the executable files from the folder 'dlls`, which is located in the directory`your mod or game'.
+`Folder` - the directory of your mod or game. In columns ![](https://i.imgur.com/t23p9tU.png) and ![](https://i.imgur.com/AzhAYR4.png) the names of the executable files from the folder 'dlls`, which is located in the directory`your mod or game'.
 
 :x: - platform version does not exist
 
