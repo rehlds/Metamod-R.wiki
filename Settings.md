@@ -2,51 +2,51 @@
 
 ### debuglevel 
  
-| **Переменная** | debuglevel 
+| **var** | debuglevel 
 | :----- | -----:
-| **Тип** | число  
-| **Принимает** | от 0 до 42
-| **По умолчанию** | 0
-| **Переопределяется** |  `+localinfo mm_debug <число>`
-| **Пример использования** | `debuglevel 0`
-| **Подробное описание** | Устанавливает начальный уровень отладки для `metamod` (так же, как cvar `meta_debug`). По умолчанию обычно `0`. Если `hlds` запущен с `-dev` параметром, то значение будет `3`.
+| **type** | int
+| **contains** | from 0 to 42
+| **default** | 0
+| **overridden** |  `+localinfo mm_debug <число>`
+| **example** | `debuglevel 0`
+| **description** | Sets the initial debugging level for metamod (same as cvar "meta_debug"). Where `<number>` is an integer, 0 and up. Default is normally 0.  If hlds is run with "-dev", default is 3.
 
 ### gamedll
-| **Переменная** | gamedll
+| **var** | gamedll
 | :----- | -----:
-| **Тип** | строка 
-| **Принимает** | `<путь>`
-| **По умолчанию** | пусто
-| **Переопределяется** |  `+localinfo mm_gamedll <путь>`
-| **Пример использования** |  `gamedll dlls/hl.dll`, `gamedll ../podbot/podbot.dll`, `gamedll /home/bots/dlls/mybot.dll`
-| **Подробное описание** | `<путь>` - либо абсолютный путь, либо относительный папки мода, к исполняемому файлу игры (например, `hl.dll`) в тех случаях, когда `Metamod-r` не может распознать запускаемую игру или мод. По умолчанию - значение пустое.
+| **type** | string
+| **contains** | `<path>`
+| **default** | null
+| **overridden** |  `+localinfo mm_gamedll <путь>`
+| **example** |  `gamedll dlls/hl.dll`, `gamedll ../podbot/podbot.dll`, `gamedll /home/bots/dlls/mybot.dll`
+| **description** | Overrides the auto-detected gamedll, in particular for bots. Where `<path>` is an absolute path, or a path relative to the gamedir. Default is empty, with gamedll being auto-recognized based on the gamedir.
 
 ### exec_cfg 
-| **Переменная** | exec_cfg 
+| **var** | exec_cfg 
 | :----- | -----:
-| **Тип** | строка 
-| **Принимает** | `<файл>`
-| **По умолчанию** | `addons/metamod/exec.cfg`
-| **Переопределяется** |  `+localinfo mm_execcfg <файл>`
-| **Пример использования** |  `exec_cfg configs/debugging.cfg`, `exec_cfg ../clan/match.cfg`
-| **Подробное описание** | Где` <файл> `- это путь относительно папки с игрой. **Внимание:** Это НЕ МОЖЕТ быть абсолютным путем, поскольку `hlds` не будет «исполнять» абсолютные пути. Переопределяет имя файла по умолчанию, содержащее команды `hlds`, которые запускаются сразу после загрузки `Metamod-r`.
-
+| **Тип** | string
+| **type** | `<file>`
+| **default** | `addons/metamod/exec.cfg`
+| **overridden** |  `+localinfo mm_execcfg <файл>`
+| **example** |  `exec_cfg configs/debugging.cfg`, `exec_cfg ../clan/match.cfg`
+| **description** | Overrides the default filename containing hlds commands to run just after loading Metamod. Where `<file>` is a path relative to the gamedir.  Note!  This CANNOT be an absolute path, as hlds will not "exec" absolute pathnames.
+ 
 ### clientmeta 
-| **Переменная** | clientmeta 
+| **var** | clientmeta 
 | :----- | -----:
-| **Тип** | флаг
-| **Принимает** | <yes/no>
-| **По умолчанию** | `yes`
-| **Переопределяется** |  `+localinfo mm_clientmeta <yes/no>`
-| **Пример использования** |  `clientmeta yes`, `clientmeta no`
-| **Подробное описание** | Настройка для отключения или включения клиентских команд Metamod (`meta list` и `meta version`). Дополнительная настройка для исправления патча `Metamod+All-Mod-Support`.
+| **type** | bool
+| **contains** | <yes/no>
+| **default** | `yes`
+| **overridden** |  `+localinfo mm_clientmeta <yes/no>`
+| **example** |  `clientmeta yes`, `clientmeta no`
+| **description** | Setting to disable or enable Metamod's client commands ('meta list' and 'meta version'). Extra setting for "Metamod+All-Mod-Support Patch". 
 
 ### dynalign_list
-| **Переменная** | clientmeta 
+| **var** | clientmeta 
 | :----- | -----:
-| **Тип** | флаг
-| **Принимает** | <yes/no>
-| **По умолчанию** | `no`
-| **Переопределяется** |   
-| **Пример использования** |  `dynalign_list yes`, `dynalign_list no`
-| **Подробное описание** | Настройка для отключения или включения динамического выравнивания списка плагинов на вывод.  **Внимание**: Этот параметр влияет на неправильный синтаксический анализ из `HLSW` во вкладке `Metamod Plugins`.
+| **type** | bool
+| **contains** | <yes/no>
+| **default** | `no`
+| **overridden** |   
+| **example** |  `dynalign_list yes`, `dynalign_list no`
+| **description** | Setting to disable or enable plugins list dynamic alignment into output.  **NOTE**: This option affect's on incorrect parse from HLSW on Tab `Metamod Plugins`.
