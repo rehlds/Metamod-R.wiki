@@ -78,7 +78,7 @@ made clear and actual list of mods,checked (**`briefly*`**) performance and adde
 | [Scientist Hunt](http://www.moddb.com/mods/scientist-hunt/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [Snow-War](http://www.moddb.com/mods/snow-war/downloads/) | :heavy_check_mark: |  :heavy_check_mark: 
 | [StargateTC](http://www.moddb.com/mods/stargatetc/downloads/) :star:| :heavy_check_mark:  |  :heavy_check_mark: | All versions: `1.x` и `2.x`.
-| [Sven Coop](http://store.steampowered.com/app/225840/Sven_Coop/) :star: | :heavy_check_mark:  |  :heavy_check_mark: | All versions: `legacy` and `steam`. `5.x` users [have the problems](https://github.com/theAsmodai/metamod-r/issues/17#issuecomment-362253473).
+| [Sven Coop](http://store.steampowered.com/app/225840/Sven_Coop/) :star: | :heavy_check_mark:  |  :heavy_check_mark: | All versions: `legacy` and `steam`. **Warning!** `5.x` users have the problems [#1](https://github.com/theAsmodai/metamod-r/issues/17#issuecomment-362253473), [#2](https://github.com/theAsmodai/metamod-r/issues/29).
 | [Swarm](http://www.moddb.com/mods/swarm/downloads) | :heavy_check_mark:  |  :heavy_check_mark: |  
 | [Team Fortress Classic](http://store.steampowered.com/app/20/Team_Fortress_Classic/) | :heavy_check_mark: | :heavy_check_mark:
 | [The Battle Grounds](http://www.moddb.com/mods/battle-grounds/downloads/) | :heavy_check_mark:  |  :heavy_check_mark: |  
