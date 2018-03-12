@@ -97,6 +97,9 @@ made clear and actual list of mods,checked (**`briefly*`**) performance and adde
 
 * _mods, exept `Counter-Strike 1.6`, `Half-Life 1` and the others marked :star: - tested only for successful launch in the [ReHLDS](https://github.com/dreamstalker/ReHLDS) + [Metamod-r](https://github.com/theAsmodai/metamod-r) environment. There were no Intensive checks. The compatibility chart is "advance". Nowadays there is a more deep testing and we try to identify all the problems with mods._
  
+
+***
+
 ## Known bugs
 
-#### SvenCoop
+### SvenCoop
