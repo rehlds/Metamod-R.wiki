@@ -25,7 +25,7 @@ _Вы можете проверить, что плагин работает, н�
 
 Если такого не наблюдается,
 ![](https://i.imgur.com/nGXAokG.png)
-обратитесь к [руководству по устранению неполадок](https://github.com/theAsmodai/metamod-r/wiki/Устранение-проблем).
+обратитесь к [руководству по устранению неполадок](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting).
 
 # Список консольных команд
 Команда пишется в связке с приставкой `meta`. _Например, `meta version`_.
