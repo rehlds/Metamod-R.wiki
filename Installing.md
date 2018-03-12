@@ -3,11 +3,11 @@ Check out [list of supported games](https://github.com/theAsmodai/metamod-r/wiki
 
 # Compatibility
 
-Do not forget that **Metamod-r** is compatible only with the following server versions and operating systems.
+**Metamod-r is incompatible with original `HLDS`. It's necessary to have installed [ReHLDS](https://github.com/dreamstalker/ReHLDS) (`API 3.1+`). There is no guarantee that the product will work in a different environment.**
 
-| Original | ReHLDS | OS
+| HLDS| [ReHLDS](https://github.com/dreamstalker/ReHLDS)| OS
 |---------| -------|  -------|  
-| :x: | `API 3.1+` | ![](https://i.imgur.com/AzhAYR4.png) ![](https://i.imgur.com/t23p9tU.png) |
+| :x: | `API 3.1+` | ![](https://i.imgur.com/AzhAYR4.png) ![](https://i.imgur.com/t23p9tU.png) |  
 
 # Installing on the game server
 * Download the latest version of _**Metamod-r**_ [![Download](https://camo.githubusercontent.com/2b15ec2fc402e02b66fde9eab7e896406caeddac/687474703a2f2f7265686c64732e6f72672f76657273696f6e2f6d6574616d6f642d2d722e737667)](http://teamcity.rehlds.org/guestAuth/downloadArtifacts.html?buildTypeId=Metamod_Publish&buildId=lastSuccessful) into any convenient place.
