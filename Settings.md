@@ -20,7 +20,7 @@ linux addons/metaPlugin/metaPlugin.so
 * Save your file `plugins.ini` and launch the server.
 * The installation is **completed**.
 
-_Вы можете проверить, что плагин работает, набрав в консоли сервера `meta list`._
+_You can check plugin performance via `meta list` command in the server console ._
 ![](https://i.imgur.com/1fVXBzc.png)
 
 Если такого не наблюдается,
