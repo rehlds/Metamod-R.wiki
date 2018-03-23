@@ -23,9 +23,9 @@ linux addons/metaPlugin/metaPlugin.so
 _You can check plugin performance via `meta list` command in the server console ._
 ![](https://i.imgur.com/1fVXBzc.png)
 
-Если такого не наблюдается,
+in case of negative result,
 ![](https://i.imgur.com/nGXAokG.png)
-обратитесь к [руководству по устранению неполадок](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting).
+apply to [руководству по устранению неполадок](https://github.com/theAsmodai/metamod-r/wiki/Troubbleshouting).
 
 # Список консольных команд
 Команда пишется в связке с приставкой `meta`. _Например, `meta version`_.
