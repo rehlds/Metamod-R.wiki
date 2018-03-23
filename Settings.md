@@ -1,6 +1,6 @@
 ## [![](https://i.imgur.com/ou0wy1S.png)](https://github.com/theAsmodai/metamod-r/wiki/English-version) Back
 
-# Connection of the plug-ins in plugins.ini
+# Connection of the plugins in plugins.ini
 As example we will use a mythical plugin `metaPlugin`. Installation of other plugins is similar.
  
 * Create the `plugins.ini` file in the `addons\metamod`folder (in case of absence of this file)
