@@ -9,16 +9,16 @@ As example we will use a mythical plugin `metaPlugin`. Installation of other plu
 * Open the `plugins.ini` file from the `metamod` folder with any text editor.
 * * To connect the plugin `metaPlugin.dll`(or `meta Plugin.so`) write the following lines to the `plugins file.ini`:
 
- _Для Windows-версии вашего сервера:_
+_ For Windows versions of your server:_
 ```
 win32 addons\metaPlugin\metaPlugin.dll
 ```
- _Для Linux-версии вашего сервера:_
+_ For Linux versions of your server:_
 ```
 linux addons/metaPlugin/metaPlugin.so
 ```
-* Сохраните ваш файл `plugins.ini` и запустите сервер.
-* Установка плагина **завершена**.
+* Save your file `plugins.ini` and launch the server.
+* The installation is **completed**.
 
 _Вы можете проверить, что плагин работает, набрав в консоли сервера `meta list`._
 ![](https://i.imgur.com/1fVXBzc.png)
