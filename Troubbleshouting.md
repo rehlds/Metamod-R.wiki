@@ -70,8 +70,8 @@ This will help for a more thorough analysis and possibly correction of your prob
 
 >
 > Способ получения дампов посредством утилиты от MicroSoft: ![](https://i.imgur.com/vqDiJ67.png) [UserModeProcessDumper](http://www.microsoft.com/en-us/download/details.aspx?id=4060) \ ![](https://i.imgur.com/Uy97ydR.png) mirror for ["UserModeProcessDumper8_1_2929_5.zip"](https://github.com/EpicMorgGames/LegacyMods/raw/master/AGHL.ru/UserModeProcessDumper8_1_2929_5.zip).
-
-Спасибо [Lev](https://github.com/LevShisterov) за настройки.
+> 
+> Спасибо [Lev](https://github.com/LevShisterov) за настройки.
 >
 > ##### 1. Инсталяция
 > Архив который вы скачали разархивируем (по умолчанию C:\kktools\userdump8.1).
