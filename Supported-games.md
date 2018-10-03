@@ -112,6 +112,8 @@ The game has a modified limit for preloading objects in the engine and client. S
 ##### How to fix:
 * Try to update `steam`-version to [Build 3082297](https://forums.svencoop.com/showthread.php/45308-Sven-Co-op-Update-Released-Build-3082297) of svencoop.
 
+> Restored API/ABI compatibility with vanilla GoldSrc/Metamod-P. The custom Sven Co-op Metamod-P build is no longer necessary (and in fact won't work anymore).
+
 ##### Workarounds:
 * Try to use ![](https://i.imgur.com/AzhAYR4.png) [metamod_unprecacher](https://github.com/In-line/metamod_unprecacher) or something similar to block unused resources.  `not tested`
 * Try to build a custom rehlds-assembly with an increased limit that is used in svencoop.  `not tested`
