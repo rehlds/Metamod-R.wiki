@@ -1,5 +1,4 @@
-# Docs has been migrated to https://rehlds.dev/docs/metamod-r/
+# WIKI IS OUTDATED
 
-**THIS DOC IS OUTDATED**
-
-***
+> [!CAUTION]
+> Docs has been migrated to https://rehlds.dev/docs/metamod-r/
