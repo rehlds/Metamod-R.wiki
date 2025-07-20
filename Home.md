@@ -1,3 +1,9 @@
+# Docs has been migrated to https://rehlds.dev/docs/metamod-r/
+
+**THIS DOC IS OUTDATED**
+
+***
+
 # metamod-r
 
 Metamod is a plugin/DLL manager that sits between the Half-Life Engine and an HL Game mod, allowing the dynamic loading/unloading of mod-like DLL plugins to add functionality to the HL server or game mod. Metamod-r is improved version of metamod.
